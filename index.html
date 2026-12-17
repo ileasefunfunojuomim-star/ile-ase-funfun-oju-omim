@@ -1,0 +1,127 @@
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3e9">
+  <meta name="description" content="Espaço exclusivo da família Ilê ASE Funfun Oju Omim.">
+
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+
+  <title>ILÊ ASE FUNFUN OJU OMIM</title>
+</head>
+
+<body>
+  <div class="app-shell">
+
+    <header class="topbar">
+      <div class="brand-mark" aria-hidden="true">✧</div>
+      <div>
+        <div class="eyebrow">ESPAÇO DA FAMÍLIA</div>
+        <div class="brand-name">ILÊ ASE</div>
+        <div class="brand-sub">FUNFUN OJU OMIM</div>
+      </div>
+      <button class="install-btn" id="installBtn" hidden>Instalar</button>
+    </header>
+
+    <main>
+      <section class="welcome">
+        <p class="eyebrow">COMUNIDADE · CONHECIMENTO · ANCESTRALIDADE</p>
+        <h1>Nosso espaço,<br><span>nossa caminhada.</span></h1>
+        <p>Um ambiente de organização, aprendizado e união para a família do Ilê.</p>
+      </section>
+
+      <section class="login-card" id="loginCard">
+        <div class="section-kicker">ACESSO RESTRITO</div>
+        <h2>Entre na sua comunidade</h2>
+        <p class="muted">Acesso destinado aos membros autorizados.</p>
+
+        <label for="email">E-mail</label>
+        <input id="email" type="email" autocomplete="username" placeholder="seuemail@exemplo.com">
+
+        <label for="password">Senha</label>
+        <input id="password" type="password" autocomplete="current-password" placeholder="Sua senha">
+
+        <button class="primary-btn" id="loginBtn">Entrar</button>
+
+        <p class="login-help" id="loginMessage" role="status">
+          Conectando ao sistema de acesso...
+        </p>
+      </section>
+
+      <section class="preview">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">CONHEÇA AS ÁREAS</div>
+            <h2>O que teremos por aqui</h2>
+          </div>
+        </div>
+
+        <div class="tile-grid">
+          <article class="tile">
+            <span>📚</span>
+            <h3>Escola de Axé</h3>
+            <p>Aulas, textos e ensinamentos da casa.</p>
+          </article>
+
+          <article class="tile">
+            <span>🌱</span>
+            <h3>Desenvolvimento</h3>
+            <p>Acompanhamento da caminhada e formação.</p>
+          </article>
+
+          <article class="tile">
+            <span>🗓️</span>
+            <h3>Calendário</h3>
+            <p>Funções, encontros e datas importantes.</p>
+          </article>
+
+          <article class="tile">
+            <span>📢</span>
+            <h3>Comunicados</h3>
+            <p>Orientações e avisos da comunidade.</p>
+          </article>
+
+          <article class="tile">
+            <span>📖</span>
+            <h3>Biblioteca</h3>
+            <p>Apostilas, vídeos e materiais autorizados.</p>
+          </article>
+
+          <article class="tile">
+            <span>🧾</span>
+            <h3>Organização</h3>
+            <p>Responsabilidades, listas e mensalidades.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="admin-note">
+        <strong>Administração do Ilê</strong>
+        <p>Área reservada ao Babalorixá para publicar conteúdos, organizar atividades e autorizar acessos.</p>
+      </section>
+    </main>
+
+    <footer>ILÊ ASE FUNFUN OJU OMIM · AXÉ</footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <script>
+    const SUPABASE_URL = "https://eerscztbzkududvngqmk.supabase.co";
+
+    const SUPABASE_KEY = "sb_publishable_4-Gi1a0xkSxw5jeaJG-E2w_V9MBrE02";
+
+    window.supabaseClient = window.supabase.createClient(
+      SUPABASE_URL,
+      SUPABASE_KEY
+    );
+  </script>
+
+  <script src="app.js"></script>
+</body>
+</html>
+

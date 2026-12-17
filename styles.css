@@ -1,0 +1,37 @@
+:root {
+  --ivory: #f7f3e9; --paper: #fffdf8; --gold: #ad8744; --gold-dark: #80612d;
+  --ink: #30291f; --muted: #756d60; --line: #e8dfcf; --soft: #f1eadc;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ivory); color: var(--ink); font-family: Georgia, "Times New Roman", serif; }
+.app-shell { max-width: 900px; margin: auto; min-height: 100vh; background: var(--paper); box-shadow: 0 0 40px #47381a0b; }
+.topbar { display:flex; align-items:center; gap:14px; padding:22px clamp(18px,5vw,48px); border-bottom:1px solid var(--line); }
+.brand-mark { width:48px; height:48px; display:grid; place-items:center; border:1px solid var(--gold); border-radius:50%; color:var(--gold); font-size:30px; }
+.eyebrow,.section-kicker { font: 600 10px/1.4 Arial,sans-serif; letter-spacing:2px; color:var(--gold-dark); }
+.brand-name { font: 700 18px Arial,sans-serif; letter-spacing:3px; }
+.brand-sub { font: 11px Arial,sans-serif; letter-spacing:2px; color:var(--muted); margin-top:3px; }
+.install-btn { margin-left:auto; border:1px solid var(--gold); background:transparent; color:var(--gold-dark); padding:9px 14px; border-radius:20px; }
+main { padding: 0 clamp(18px,5vw,48px) 34px; }
+.welcome { padding:46px 0 26px; }
+.welcome h1 { font-size:clamp(34px,7vw,58px); line-height:1.04; font-weight:500; margin:12px 0; }
+.welcome h1 span { color:var(--gold-dark); font-style:italic; }
+.welcome p:last-child { max-width:520px; color:var(--muted); line-height:1.65; font-size:16px; }
+.login-card { max-width:540px; margin:12px auto 48px; padding:clamp(22px,4vw,34px); background:#fff; border:1px solid var(--line); border-radius:18px; box-shadow:0 12px 34px #47381a0b; }
+h2 { font-size:25px; font-weight:500; margin:8px 0; }
+.muted,.tile p,.admin-note p { color:var(--muted); line-height:1.5; font-size:14px; }
+label { display:block; font:600 12px Arial,sans-serif; margin:18px 0 7px; }
+input { width:100%; padding:14px; border:1px solid var(--line); border-radius:9px; background:#fffdf9; font-size:15px; color:var(--ink); }
+input:focus { outline:2px solid #ad874455; border-color:var(--gold); }
+.primary-btn { width:100%; margin-top:20px; border:0; border-radius:9px; padding:15px; color:white; background:var(--gold-dark); font-weight:700; font-size:15px; }
+.login-help { font:12px/1.5 Arial,sans-serif; color:var(--muted); margin:13px 0 0; }
+.section-heading { display:flex; justify-content:space-between; align-items:end; margin-bottom:18px; }
+.tile-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+.tile { border:1px solid var(--line); border-radius:13px; padding:18px; background:#fffefa; }
+.tile span { font-size:24px; }
+.tile h3 { font-size:17px; font-weight:500; margin:10px 0 5px; }
+.tile p { margin:0; }
+.admin-note { margin-top:28px; padding:20px; border-left:3px solid var(--gold); background:var(--soft); }
+.admin-note p { margin-bottom:0; }
+footer { border-top:1px solid var(--line); text-align:center; padding:22px; color:var(--muted); font-size:12px; }
+@media(min-width:650px) { .tile-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+@media(max-width:380px) { .brand-name {font-size:15px;} .tile {padding:14px;} }

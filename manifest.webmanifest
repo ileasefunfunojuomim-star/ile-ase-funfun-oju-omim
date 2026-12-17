@@ -1,0 +1,17 @@
+{
+  "name": "Ilê ASE Funfun Oju Omim",
+  "short_name": "Ilê ASE",
+  "description": "Espaço exclusivo da família Ilê ASE Funfun Oju Omim",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fffdf8",
+  "theme_color": "#f7f3e9",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="112" fill="#f7f3e9"/>
+<circle cx="256" cy="256" r="184" fill="none" stroke="#ad8744" stroke-width="8"/>
+<circle cx="256" cy="256" r="160" fill="none" stroke="#ad8744" stroke-width="2"/>
+<path d="M256 112l24 104 104 40-104 24-24 104-24-104-104-24 104-40z" fill="none" stroke="#80612d" stroke-width="8" stroke-linejoin="round"/>
+<circle cx="256" cy="256" r="22" fill="#ad8744"/>
+<text x="256" y="430" text-anchor="middle" font-family="Georgia" font-size="25" fill="#80612d" letter-spacing="5">ILÊ ASE</text>
+</svg>
